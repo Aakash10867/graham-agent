@@ -1,11 +1,11 @@
 {
   "status": "OK",
-  "matured_cohorts": 33,
-  "snapshots_clean": 86,
+  "matured_cohorts": 34,
+  "snapshots_clean": 87,
   "min_required": 1,
   "horizon_trading_days": 63,
   "benchmark": "NIFTYBEES.NS",
-  "generated": "2026-11-30T19:51:25",
+  "generated": "2026-12-02T02:37:40",
   "caveats": [
     "Cross-sectional ladder: within a cohort all buckets share the same window, so a good/bad quarter lifts or sinks them together and cancels out of the high-minus-low spread.",
     "Daily cohorts overlap ~62/63 days \u2014 they sharpen the estimate but are NOT independent. The band uses effective N = calendar span / horizon, not the raw cohort count.",
@@ -27,81 +27,81 @@
   },
   "ladder": {
     "0": {
-      "cohorts": 33,
-      "mean_fwd_return": -0.0104,
-      "mean_fwd_return_net": -0.0157,
-      "mean_fwd_return_net_small": -0.0433,
-      "total_missing": 570,
+      "cohorts": 34,
+      "mean_fwd_return": -0.0101,
+      "mean_fwd_return_net": -0.0154,
+      "mean_fwd_return_net_small": -0.043,
+      "total_missing": 578,
       "sampled": true,
       "mean_excess_vs": {
-        "nifty50": 0.0022,
-        "midcap150": 0.0473,
-        "smallcap250": -0.0011
+        "nifty50": 0.0002,
+        "midcap150": 0.0465,
+        "smallcap250": -0.0008
       }
     },
     "1": {
-      "cohorts": 33,
-      "mean_fwd_return": -0.0177,
-      "mean_fwd_return_net": -0.0229,
-      "mean_fwd_return_net_small": -0.0505,
-      "total_missing": 381,
+      "cohorts": 34,
+      "mean_fwd_return": -0.019,
+      "mean_fwd_return_net": -0.0243,
+      "mean_fwd_return_net_small": -0.0519,
+      "total_missing": 389,
       "sampled": true,
       "mean_excess_vs": {
-        "nifty50": -0.005,
-        "midcap150": 0.04,
-        "smallcap250": -0.0084
+        "nifty50": -0.0088,
+        "midcap150": 0.0376,
+        "smallcap250": -0.0097
       }
     },
     "2": {
-      "cohorts": 33,
-      "mean_fwd_return": -0.0218,
-      "mean_fwd_return_net": -0.027,
-      "mean_fwd_return_net_small": -0.0546,
-      "total_missing": 190,
+      "cohorts": 34,
+      "mean_fwd_return": -0.0227,
+      "mean_fwd_return_net": -0.028,
+      "mean_fwd_return_net_small": -0.0556,
+      "total_missing": 195,
       "sampled": true,
       "mean_excess_vs": {
-        "nifty50": -0.0091,
-        "midcap150": 0.0359,
-        "smallcap250": -0.0125
+        "nifty50": -0.0125,
+        "midcap150": 0.0339,
+        "smallcap250": -0.0134
       }
     },
     "3": {
-      "cohorts": 33,
-      "mean_fwd_return": -0.0173,
-      "mean_fwd_return_net": -0.0226,
-      "mean_fwd_return_net_small": -0.0502,
-      "total_missing": 405,
+      "cohorts": 34,
+      "mean_fwd_return": -0.0174,
+      "mean_fwd_return_net": -0.0227,
+      "mean_fwd_return_net_small": -0.0503,
+      "total_missing": 412,
       "sampled": false,
       "mean_excess_vs": {
-        "nifty50": -0.0047,
-        "midcap150": 0.0403,
-        "smallcap250": -0.0081
+        "nifty50": -0.0072,
+        "midcap150": 0.0392,
+        "smallcap250": -0.0082
       }
     },
     "4": {
-      "cohorts": 33,
-      "mean_fwd_return": -0.0467,
-      "mean_fwd_return_net": -0.0519,
-      "mean_fwd_return_net_small": -0.0795,
-      "total_missing": 73,
+      "cohorts": 34,
+      "mean_fwd_return": -0.0471,
+      "mean_fwd_return_net": -0.0524,
+      "mean_fwd_return_net_small": -0.08,
+      "total_missing": 74,
       "sampled": false,
       "mean_excess_vs": {
-        "nifty50": -0.034,
-        "midcap150": 0.011,
-        "smallcap250": -0.0374
+        "nifty50": -0.0369,
+        "midcap150": 0.0095,
+        "smallcap250": -0.0378
       }
     },
     "5": {
-      "cohorts": 33,
-      "mean_fwd_return": -0.0204,
-      "mean_fwd_return_net": -0.0257,
-      "mean_fwd_return_net_small": -0.0533,
-      "total_missing": 21,
+      "cohorts": 34,
+      "mean_fwd_return": -0.0214,
+      "mean_fwd_return_net": -0.0267,
+      "mean_fwd_return_net_small": -0.0543,
+      "total_missing": 22,
       "sampled": false,
       "mean_excess_vs": {
-        "nifty50": -0.0078,
-        "midcap150": 0.0373,
-        "smallcap250": -0.0111
+        "nifty50": -0.0112,
+        "midcap150": 0.0352,
+        "smallcap250": -0.0122
       }
     }
   },
@@ -109,22 +109,22 @@
   "independent_quarters": 1,
   "spread_high_minus_low": {
     "definition": "mean(buckets 4,5) - mean(buckets 0,1) forward return",
-    "point": -0.0195,
+    "point": -0.0197,
     "ci95": [
-      -0.0618,
-      0.0228
+      -0.0615,
+      0.022
     ],
-    "n_cohorts": 33,
+    "n_cohorts": 34,
     "independent_quarters": 1
   },
   "spread_high_minus_low_net": {
     "definition": "same spread, net of costs at Rs 5,000 per position",
-    "point": -0.0195,
+    "point": -0.0197,
     "ci95": [
-      -0.0617,
-      0.0228
+      -0.0614,
+      0.022
     ],
-    "n_cohorts": 33,
+    "n_cohorts": 34,
     "independent_quarters": 1
   }
 }
